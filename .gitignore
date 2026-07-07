@@ -3,3 +3,4 @@
 node_modules/*
 aframe/build/*.txt
 three.js/build/*.txt
+.claude/settings.local.json
